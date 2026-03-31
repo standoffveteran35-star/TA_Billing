@@ -1,0 +1,10 @@
+{
+  "name": "talent-academy",
+  "version": "1.0.0",
+  "description": "Talent Academy JEE/NEET/MHT-CET Coaching — Student Billing & Invoice Management System",
+  "private": true,
+  "scripts": {
+    "dev": "npx -y serve public",
+    "start": "npx -y serve public"
+  }
+}

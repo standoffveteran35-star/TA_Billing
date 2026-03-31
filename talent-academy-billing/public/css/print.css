@@ -1,0 +1,22 @@
+/* ═══ PRINT STYLES ═══ */
+@media print {
+    body { background: #fff !important; color: #000 !important; }
+    .app-shell, .sidebar, .top-bar, .page-toolbar, .modal-overlay,
+    .toast-container, .invoice-actions, .login-screen,
+    .btn, button { display: none !important; }
+
+    .invoice-preview {
+        display: block !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    .inv-header { border-bottom: 2px solid #1a6e73 !important; }
+    .inv-table { page-break-inside: avoid; }
+    .inv-table th { background: #f0f0f0 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .inv-balance td { border-top: 2px solid #1a6e73 !important; color: #1a6e73 !important; }
+
+    @page { size: A4; margin: 15mm; }
+}
